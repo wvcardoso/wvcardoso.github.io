@@ -77,7 +77,7 @@ body {
 }
 
 /* Ajuste de tamanho dos ícones Lucide */
-.icon-item i {
+.icon-item svg {
     width: 24px;
     height: 24px;
     stroke-width: 2.5px; /* Deixa o ícone levemente mais grosso e legível */
